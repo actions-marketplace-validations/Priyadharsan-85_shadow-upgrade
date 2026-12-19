@@ -28,7 +28,7 @@ jobs:
       contents: read
       id-token: write # trusted publishing and provenance
     steps:
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@v7.0.1
       # No registry-url: it writes an .npmrc that asks for a token (NODE_AUTH_TOKEN),
       # which can keep npm from using trusted publishing.
       - uses: actions/setup-node@v7
@@ -84,7 +84,7 @@ jobs:
     permissions:
       contents: write
     steps:
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@v7.0.1
       - name: Point v<major> at this release
         run: |
           major="${GITHUB_REF_NAME%%.*}"
